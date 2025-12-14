@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone</title>
+    </head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>Instagram</h1>
+            </div>
+            <nav class="main-nav">
+                <a href="#" class="nav-item active">Home</a>
+                <a href="#" class="nav-item">Search</a>
+                <a href="#" class="nav-item">Explore</a>
+                <a href="#" class="nav-item">Reels</a>
+                <a href="#" class="nav-item">Messages</a>
+                <a href="#" class="nav-item">Notifications</a>
+                <a href="#" class="nav-item">Create (New Post)</a>
+                <a href="#" class="nav-item">Profile</a>
+            </nav>
+            <div class="more-options">
+                <a href="#" class="nav-item">More</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <section class="stories-bar">
+                <div class="story-item">
+                    <img src="placeholder-story-img.jpg" alt="Your Story">
+                    <p class="username">Your Story</p>
+                </div>
+                <div class="story-item">
+                    <img src="placeholder-story-img-2.jpg" alt="User 2 Story">
+                    <p class="username">user_name_2</p>
+                </div>
+                </section>
+
+            <section class="feed">
+
+                <article class="post">
+                    <header class="post-header">
+                        <div class="user-info">
+                            <img class="profile-pic" src="placeholder-user-1.jpg" alt="User 1">
+                            <span class="username">user_name_1</span>
+                            <span class="time-ago">• 3h</span>
+                        </div>
+                        <button class="options-btn">...</button>
+                    </header>
+                    <div class="post-media">
+                        <img src="placeholder-post-1.jpg" alt="Post content" class="post-image">
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn">Like</button>
+                        <button class="action-btn">Comment</button>
+                        <button class="action-btn">Share</button>
+                        <button class="action-btn save-btn">Save</button>
+                    </div>
+                    <div class="post-details">
+                        <p class="likes-count">1,234 likes</p>
+                        <p class="caption">
+                            <span class="username">user_name_1</span> This is a great caption... <button class="more-btn">more</button>
+                        </p>
+                        <button class="view-comments">View all 15 comments</button>
+                        <div class="comment-input">
+                            <input type="text" placeholder="Add a comment...">
+                            <button class="post-comment-btn">Post</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="post">
+                    <p>Another Post Placeholder</p>
+                </article>
+
+            </section>
+        </main>
+
+        <aside class="suggestions-panel">
+            <div class="profile-summary">
+                <img class="profile-pic" src="placeholder-my-profile.jpg" alt="My Profile">
+                <div class="text-info">
+                    <span class="username">my_username</span>
+                    <span class="fullname">My Full Name</span>
+                </div>
+                <button class="switch-btn">Switch</button>
+            </div>
+
+            <div class="suggestions-list">
+                <h3>Suggestions For You</h3>
+                <div class="suggestion-item">
+                    <img class="profile-pic" src="placeholder-suggested-1.jpg" alt="Suggested User 1">
+                    <div class="text-info">
+                        <span class="username">suggested_user_1</span>
+                        <span class="reason">Followed by a friend</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <p>More suggestions...</p>
+            </div>
+
+            <footer class="info-footer">
+                <p>&copy; 2025 INSTAGRAM FROM META</p>
+            </footer>
+        </aside>
+
+    </div>
+
+</body>
+</html>
